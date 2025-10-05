@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Expense record</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Expense record</h1>
+    <form id="expense-form">
+      <select name="category">
+        <option value="food">food</option>
+        <option value="grocery">grocery</option>
+        <option value="shoping">shoping</option>
+        <option value="travelling">travelling</option>
+        <option value="others">others</option>
+      </select>
+      <input type="number" id="amount" placeholder="Amount" required />
+      <button type="submit">Add Expense</button>
+    </form>
+    <ul id="expense-list"></ul>
+    <h2>Total: ₹<span id="total">0</span></h2>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

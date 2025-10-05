@@ -1,0 +1,111 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container Styling */
+body {
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.container {
+  background-color: black;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+h1 {
+  margin-bottom: 18px;
+  color: yellow;
+  font-size: 2.2em;
+  letter-spacing: 0.8px;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+select, input {
+  padding: 15px;
+  border:black;
+  border-radius: 10px;
+  outline:black;
+  font-size: 1.2em;
+}
+
+button {
+  background: #00C896;
+  border: a=blue;
+  padding: 10px;
+  border-radius: 100px;
+  color: white;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+button:hover {
+  background: #00A77F;
+  transform: scale(1.05);
+}
+
+ul {
+  list-style: disc;
+  text-align: right;
+  margin-top: 10px;
+  padding: 0;
+}
+
+li {
+  background: rgba(244, 0, 0, 0.948);
+  border-radius: 10px;
+  padding: 10px;
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: rgba(233, 4, 4, 0.25);
+}
+
+.delete-btn {
+  background: #000000;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #06dcdc;
+}
+
+/* Total */
+h2 {
+  margin-top: 20px;
+  font-size: 1.4em;
+}
